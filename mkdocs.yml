@@ -56,6 +56,8 @@ nav:
   - Файлы:
       - Синхронизация: files/sync.md
       - Правка файлов: files/edit.md
+      - Поиск по файлам: files/search.md
+      - Загрузка медиа: files/media.md
       - Откат файлов: files/rollback.md
   - База данных:
       - Дампы: database/dumps.md
