@@ -11,7 +11,7 @@
         ├── config/          # настройки, секреты, MCP
         ├── data/            # app.db, индексы, документы, скиллы
         ├── runtime/         # логи, tmp, браузер
-        ├── backups/         # db, files, archives
+        ├── backups/         # db (.db.zst), files, archives
         └── www_data_site/   # зеркало сайта
 ```
 
