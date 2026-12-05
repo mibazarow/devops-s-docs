@@ -1,0 +1,78 @@
+site_name: DevOP-S
+site_description: Документация DevOP-S — управление сайтами на 1С-Битрикс
+site_url: https://mibazarow.github.io/devops-s-docs/
+repo_url: https://github.com/mibazarow/devops-s-docs
+repo_name: mibazarow/devops-s-docs
+docs_dir: docs
+theme:
+  name: material
+  language: ru
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Тёмная тема
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Светлая тема
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+plugins:
+  - search:
+      lang: ru
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - def_list
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - Главная: index.md
+  - Начало работы:
+      - Установка: getting-started/install.md
+      - Первый запуск: getting-started/first-run.md
+  - Проекты:
+      - Добавление проекта: projects/add.md
+      - Переключение проектов: projects/switch.md
+  - Сервер:
+      - SSH-доступ: server/ssh.md
+      - Проверка сайта: server/site-check.md
+  - Файлы:
+      - Синхронизация: files/sync.md
+      - Правка файлов: files/edit.md
+      - Откат файлов: files/rollback.md
+  - База данных:
+      - Дампы: database/dumps.md
+      - Восстановление: database/restore.md
+      - D7-инструменты: database/d7.md
+      - Поиск по содержимому: database/search.md
+  - Агент:
+      - Чат и задачи: agent/chat.md
+      - Память и скиллы: agent/memory-skills.md
+      - Браузер: agent/browser.md
+  - Архив сайта: archive.md
+  - Настройки:
+      - Провайдер LLM: settings/provider.md
+      - Расписания: settings/schedules.md
+  - Обновление приложения: updates.md
+  - Безопасность:
+      - Секреты: security/secrets.md
+      - Где лежат данные: security/data-location.md
+  - Диагностика: troubleshooting.md
+  - Планы: roadmap.md
