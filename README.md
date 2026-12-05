@@ -4,6 +4,8 @@
 
 <h3>Сайт на 1С-Битрикс под контролем. Бэкап — у вас.</h3>
 
+<p><b>2 недели разработки. 28 лет опыта.</b></p>
+
 <p><b>Кроссплатформенное приложение для macOS, Windows и Linux.</b><br>
 Живёт на вашем компьютере и управляет сайтом и сервером через ИИ-агента.</p>
 
@@ -201,7 +203,8 @@ https://mibazarow.github.io/devops-s-docs/
 
 <div align="center">
 
-<b>DevOP-S — ваш сайт, ваши правила, ваш бэкап.</b>
+<b>2 недели разработки. 28 лет опыта.</b><br>
+DevOP-S — ваш сайт, ваши правила, ваш бэкап.
 
 <a href="https://mibazarow.github.io/devops-s-docs/">Документация</a> ·
 <a href="https://github.com/mibazarow/devops-s-docs">GitHub</a>
