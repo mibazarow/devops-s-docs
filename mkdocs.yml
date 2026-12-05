@@ -74,7 +74,7 @@ nav:
   - Настройки:
       - Провайдер LLM: settings/provider.md
       - Расписания: settings/schedules.md
-      - Уведомления и трей: settings/desktop.md
+      - Уведомления и сон: settings/desktop.md
   - Обновление приложения: updates.md
   - Безопасность:
       - Секреты: security/secrets.md
