@@ -52,6 +52,7 @@ nav:
       - Переключение проектов: projects/switch.md
   - Сервер:
       - SSH-доступ: server/ssh.md
+      - Управление сервером: server/management.md
       - Проверка сайта: server/site-check.md
   - Файлы:
       - Синхронизация: files/sync.md
