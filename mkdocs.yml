@@ -73,6 +73,7 @@ nav:
   - Настройки:
       - Обзор: settings/overview.md
       - Провайдер LLM: settings/provider.md
+      - Внешние MCP: settings/mcp.md
       - Расписания: settings/schedules.md
       - Уведомления и сон: settings/desktop.md
   - Обновление приложения: updates.md
