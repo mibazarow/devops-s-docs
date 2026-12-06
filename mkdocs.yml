@@ -71,6 +71,7 @@ nav:
       - Браузер: agent/browser.md
   - Архив сайта: archive.md
   - Настройки:
+      - Обзор: settings/overview.md
       - Провайдер LLM: settings/provider.md
       - Расписания: settings/schedules.md
       - Уведомления и сон: settings/desktop.md
