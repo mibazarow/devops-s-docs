@@ -13,7 +13,7 @@
 ├── models/                  # EmbeddingGemma
 ├── runtime/logs/            # журналы приложения
 └── projects/
-    └── example.com/
+    └── example_com/
         ├── config/          # настройки, секреты, MCP
         ├── data/            # app.db, индексы, документы, скиллы
         ├── runtime/         # логи, tmp, браузер

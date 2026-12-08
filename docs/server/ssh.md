@@ -21,7 +21,7 @@
 ## Что проверяется
 
 - Версия ОС и PHP.
-- `php`, `mysqldump`, `mysql`, `git`, `rsync`.
+- `php`, `mysqldump`, `mysql`, `git`, `find`.
 - Свободное место.
 - Права на папку сайта.
 - Наличие `bitrix` и `upload`.

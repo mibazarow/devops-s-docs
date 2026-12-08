@@ -10,19 +10,25 @@
 Живёт на вашем компьютере и управляет сайтом и сервером через ИИ-агента.</p>
 
 <p>
-<img alt="macOS — сейчас" src="https://img.shields.io/badge/macOS-current-2ea043?style=flat-square">
-<img alt="Windows — следующая" src="https://img.shields.io/badge/Windows-next-1f6feb?style=flat-square">
-<img alt="Linux — позже" src="https://img.shields.io/badge/Linux-later-6e7781?style=flat-square">
+<img alt="macOS — beta" src="https://img.shields.io/badge/macOS-beta-2ea043?style=flat-square">
+<img alt="Windows — beta" src="https://img.shields.io/badge/Windows-beta-1f6feb?style=flat-square">
+<img alt="Linux — later" src="https://img.shields.io/badge/Linux-later-6e7781?style=flat-square">
 <img alt="1C-Bitrix" src="https://img.shields.io/badge/1C%20Bitrix-supported-9b59b6?style=flat-square">
 <img alt="Tauri 2 + Rust" src="https://img.shields.io/badge/Tauri%202-Rust-ffc131?style=flat-square">
-<img alt="Preview" src="https://img.shields.io/badge/status-preview-orange?style=flat-square">
+<img alt="Beta" src="https://img.shields.io/badge/status-beta-orange?style=flat-square">
 </p>
 
 <p>
+<a href="https://mibazarow.github.io/devops-s-docs/download/"><b>Скачать</b></a> ·
 <a href="https://mibazarow.github.io/devops-s-docs/getting-started/install/"><b>Установить</b></a> ·
 <a href="https://mibazarow.github.io/devops-s-docs/getting-started/first-run/"><b>Первый запуск</b></a> ·
 <a href="https://mibazarow.github.io/devops-s-docs/"><b>Документация</b></a>
 </p>
+
+> [!WARNING]
+> **Это бета-версия.** Программа ещё обкатывается. Используйте её на свой
+> страх и риск, обязательно делайте резервные копии важных данных и проверяйте
+> результат перед применением на живом сайте. Стабильной версии пока нет.
 
 </div>
 
@@ -145,29 +151,28 @@ DevOP-S забирает это на себя. И, главное, **держи�
 
 ## Платформы
 
-DevOP-S — универсальное приложение. Сейчас оно тестируется на macOS; следующая и
-приоритетная платформа — Windows, потому что на ней работает большинство
-владельцев сайтов. Затем — Linux.
+DevOP-S — универсальное приложение. Бета-сборки уже есть для macOS (Apple
+Silicon) и Windows x64. Следующая платформа — Linux x64.
 
-**Покупать Mac для этого не нужно.** Windows-сборка — следующий приоритет, и она
-будет полноценной, а не «когда-нибудь потом».
+**Покупать Mac для этого не нужно.** Windows-сборка — полноценная: внутри
+Chrome, EmbeddingGemma, WebView2 и VC++ Runtime.
 
 | Платформа | Статус |
 |---|---|
-| **macOS** (Apple Silicon) | Текущая тестовая платформа |
-| **Windows x64** | Следующая, приоритет |
-| **Linux x64** | После Windows |
+| **macOS** (Apple Silicon) | Бета |
+| **Windows x64** | Бета |
+| **Linux x64** | В планах |
 
 ---
 
 ## Как начать
 
-1. Установите приложение.
+1. Скачайте и установите приложение для своей ОС.
 2. Подключите сервер по SSH и подтвердите отпечаток ключа.
 3. Приложение найдёт папку сайта и синхронизирует файлы.
 4. Скажите агенту, что нужно сделать.
 
-[**Установить**](https://mibazarow.github.io/devops-s-docs/getting-started/install/) ·
+[**Скачать**](https://mibazarow.github.io/devops-s-docs/download/) ·
 [**Первый запуск**](https://mibazarow.github.io/devops-s-docs/getting-started/first-run/) ·
 [**Добавить проект**](https://mibazarow.github.io/devops-s-docs/projects/add/)
 
@@ -220,7 +225,7 @@ DevOP-S — рабочий инструмент по сайту, а не соб�
 - Не заменяет профессионального разработчика: сложные доработки, архитектура и интеграции — к специалисту.
 - Не будет болтать и подстраиваться под манеру речи: это рабочий инструмент, а не собеседник.
 - Для работы нужен свой VPS или сервер с SSH.
-- Сейчас тестируется macOS; Windows — следующая и приоритетная платформа, затем Linux. Покупать Mac не требуется.
+- Сейчас доступны бета-сборки macOS и Windows. Linux — в планах. Покупать Mac не требуется.
 - Переезд на новый сервер и удаление сайта с сервера пока выполняются вручную.
 
 </details>
