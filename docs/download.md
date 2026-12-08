@@ -5,37 +5,40 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.2.3 beta**, 8 декабря 2026.
+Текущая версия: **0.2.4 beta**, 8 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.2.3/DevOP-S-0.2.3-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.2.4/DevOP-S-0.2.4-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `cf872014cc8566846beb0dba4b17f6d4169c759488be01c5a646526ccf532cb7`
+- SHA-256: `04bd2471074e14a5d1bdf34f4d4586246bd76b86d71bd15173c52dad47a3d2d9`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.2.3/DevOP-S-0.2.3-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.2.4/DevOP-S-0.2.4-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `86a142f69b57a7733278b5451fa4fdb64e087aa0c9bfceb2211c47db3b38f146`
+- SHA-256: `9638d3ddd42802f9478a19ce9a0839a0a850c4a272b5f813bd4ebc15d9db54ed`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.2.3
+## Что нового в 0.2.4
 
-- Встроенный BxMCP теперь виден агенту как сервер `bitrix`; пустой
-  `config/mcp.json` больше не означает «MCP нет».
+- Встроенная документация framework-docs входит в поставку; docs-MCP и
+  поиск по документации работают без сети.
+- Первичное ядро скачивается одним tar-потоком, а не 127 тысячами файлов.
+- Встроенный BxMCP виден агенту как сервер `bitrix`; пустой `config/mcp.json`
+  больше не означает «MCP нет».
 - После онбординга сначала скачивается только публичная часть. Через несколько
   секунд можно работать с сайтом.
 - Ядро и `upload/` докачиваются в фоне. В чате висит заметное предупреждение:
