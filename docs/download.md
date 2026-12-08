@@ -5,47 +5,50 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.2.1 beta**, 8 декабря 2026.
+Текущая версия: **0.2.2 beta**, 8 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.2.1/DevOP-S-0.2.1-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.2.2/DevOP-S-0.2.2-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `dd0f98536982c1fce3607aa9a37698fe89b2b1785925597e2c185bc966b0cd48`
+- SHA-256: `bb4b47198b35a3ae0d96a8421d5b6a3133055a8978e0973f6a2cf3504c806697`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.2.1/DevOP-S-0.2.1-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.2.2/DevOP-S-0.2.2-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `694112f9f0b222e6e94b1e68b380839876c239624b896e63da027659132f7ef0`
+- SHA-256: `687a6318d0e46fa372233c0357126a19e92df9cd253bb4b14f7367e86ff44852`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.2.1
+## Что нового в 0.2.2
 
-- Первый запуск: после онбординга сайт синхронизируется автоматически,
-  с блокирующим экраном и этапами «публичная часть → ядро → загрузки».
-- Папка проекта называется по домену: `devops.camouf.ru` → `devops_camouf_ru`.
-- Синхронизация и деплой больше не требуют `rsync`, `ssh`, `sh` или `git` на
-  компьютере.
-- Встроенный Chrome и EmbeddingGemma.
-- Windows-установщик несёт WebView2 и VC++ Runtime.
-- Bypass: действия без подтверждений.
-- `server_exec`: управление сервером под root по явному запросу.
+- После онбординга сначала скачивается только публичная часть. Через несколько
+  секунд можно работать с сайтом.
+- Ядро и `upload/` докачиваются в фоне. В чате висит заметное предупреждение:
+  пока работайте только с публичной частью.
+- Когда ядро и `upload/` готовы, предупреждение исчезает автоматически.
+- Если фоновая синхронизация упала, в предупреждении есть кнопка «Повторить».
+- Исправлен медленный обход `bitrix`: список файлов снимается одним `find`.
+- Папка проекта по домену: `devops.camouf.ru` → `devops_camouf_ru`.
 
-## Обновление
+## Что было в 0.2.1
 
-Автоматического обновления нет. Закройте приложение, установите новую версию
-поверх старой. Данные в `~/DEVOP_S_WORKAREA` сохраняются. Перед обновлением
-сделайте копию рабочей области.
+- Первичная синхронизация после онбординга.
+- Синхронизация и деплой без системных `sh`, `rsync`, `ssh`, `sshpass`.
+- Локальный git через `git2`, документация без git.
+- Встроенные Chrome for Testing 158 и EmbeddingGemma.
+- Windows: offline WebView2 и app-local VC++ Runtime.
+- Bypass и `server_exec`.
+- Кнопка «Стоп» и автоназвание чата.
