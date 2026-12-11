@@ -69,6 +69,7 @@ nav:
       - Поиск по содержимому: database/search.md
   - Агент:
       - Чат и задачи: agent/chat.md
+      - Долгие задачи: agent/long-tasks.md
       - Память и скиллы: agent/memory-skills.md
       - Браузер: agent/browser.md
   - Архив сайта: archive.md
