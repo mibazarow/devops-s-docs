@@ -9,7 +9,7 @@
 ## Провайдер LLM
 
 <p align="center">
-  <img src="../assets/screens/onboarding-provider-empty.png" alt="Онбординг: подключение провайдера LLM" width="820">
+  <img src="../../assets/screens/onboarding-provider-empty.png" alt="Онбординг: подключение провайдера LLM" width="820">
 </p>
 
 <p align="center"><em>Шаг 1: endpoint и ключ. Ключ остаётся на компьютере.</em></p>
@@ -19,7 +19,7 @@
 локально в `config/secrets.json` с ограниченными правами.
 
 <p align="center">
-  <img src="../assets/screens/onboarding-provider-filled.png" alt="Онбординг: выбран провайдер, модель и контекст" width="820">
+  <img src="../../assets/screens/onboarding-provider-filled.png" alt="Онбординг: выбран провайдер, модель и контекст" width="820">
 </p>
 
 <p align="center"><em>После загрузки моделей выберите модель и максимум контекста.</em></p>
@@ -32,7 +32,7 @@
 ## Сервер и сайт
 
 <p align="center">
-  <img src="../assets/screens/onboarding-server.png" alt="Онбординг: подключение сервера и подтверждение SSH" width="820">
+  <img src="../../assets/screens/onboarding-server.png" alt="Онбординг: подключение сервера и подтверждение SSH" width="820">
 </p>
 
 <p align="center"><em>Шаг 2: сервер, сайт и отпечаток SSH. Адрес и сайт на снимке заменены на пример.</em></p>
@@ -47,7 +47,7 @@
 ## Первичная синхронизация
 
 <p align="center">
-  <img src="../assets/screens/onboarding-sync-public.png" alt="Первичная синхронизация публичной части" width="760">
+  <img src="../../assets/screens/onboarding-sync-public.png" alt="Первичная синхронизация публичной части" width="760">
 </p>
 
 <p align="center"><em>Сначала скачивается публичная часть. Ядро и upload идут фоном.</em></p>
@@ -67,7 +67,7 @@
 ## После онбординга
 
 <p align="center">
-  <img src="../assets/screens/app-interface.png" alt="Главный экран Dev.OP-S после первой синхронизации" width="900">
+  <img src="../../assets/screens/app-interface.png" alt="Главный экран Dev.OP-S после первой синхронизации" width="900">
 </p>
 
 <p align="center"><em>Главный экран: чат, режим работы и предупреждение о фоновой синхронизации.</em></p>

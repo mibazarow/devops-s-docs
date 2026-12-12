@@ -40,7 +40,7 @@
 ## Экран «Расписания»
 
 <p align="center">
-  <img src="../assets/screens/schedules.png" alt="Экран расписаний: штатные задачи и ручной запуск" width="900">
+  <img src="../../assets/screens/schedules.png" alt="Экран расписаний: штатные задачи и ручной запуск" width="900">
 </p>
 
 <p align="center"><em>Штатные задачи, последний и следующий запуск, кнопка «Запустить сейчас».</em></p>

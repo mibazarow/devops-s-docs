@@ -9,7 +9,7 @@
 Основной способ работы — поставить задачу обычными словами.
 
 <p align="center">
-  <img src="../assets/screens/app-interface.png" alt="Главный экран чата Dev.OP-S" width="900">
+  <img src="../../assets/screens/app-interface.png" alt="Главный экран чата Dev.OP-S" width="900">
 </p>
 
 <p align="center"><em>Главный экран: новый чат, режим работы и поле задачи. На снимке идёт фоновая синхронизация ядра.</em></p>
