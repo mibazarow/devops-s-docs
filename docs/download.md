@@ -5,40 +5,49 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.4.2 beta**, 12 декабря 2026.
+Текущая версия: **0.4.3 beta**, 12 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.4.2/Dev.OP-S-0.4.2-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.4.3/Dev.OP-S-0.4.3-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `ce08e0815680cc6f174f0840f05fc436e0b082ba7dda8e4508a99ecf40f90c5c`
+- SHA-256: `f98764e256053857f9b6320dda026fb3bfbecf7aed7f2fcc82963fcbeb9eac54`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.4.2/Dev.OP-S-0.4.2-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.4.3/Dev.OP-S-0.4.3-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `271269193d12f9c3f5ddc1e2e45aae974280a44c0ef1928db54e044cf39804db`
+- SHA-256: `7985771e604ad84c4fe8dcf73087f9048bc86065038663c8294ca7807e27242a`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.4.2
+## Что нового в 0.4.3
 
-- Исправлена индексация содержимого: PHP-мост больше не обрезает большие
-  ответы, элементы и разделы идут страницами.
+- После онбординга появляется чат **«Безопасность сервера»**: проверка root,
+  создание `devops`, sudo, ключевой вход, закрытие root/пароля.
+- Розовое выделение чата, напоминание через сутки и возврат после удаления,
+  пока защита не настроена.
+- Агент получает профиль доступа: теперь он знает, что работает не под root,
+  а файлы сайта принадлежат веб-пользователю.
+- Деплой после переключения работает через `sudo`, сохраняя владельца и права.
+- Исправлена индексация содержимого: PHP-мост не обрезает большие ответы.
 - Markdown-таблицы в чате получили белый фон.
-- Остальное — возможности 0.4.1: долгие задачи, поиск к сообщению, блокировки,
-  расписания, локальные изменения, Windows-уведомления и retention снимков.
+
+## Что было в 0.4.2
+
+- Исправлена индексация содержимого: PHP-мост не обрезает большие ответы.
+- Markdown-таблицы в чате получили белый фон.
 
 ## Что было в 0.4.1
 
