@@ -5,34 +5,40 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.5.1 beta**, 12 декабря 2026.
+Текущая версия: **0.5.2 beta**, 12 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.5.1/Dev.OP-S-0.5.1-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.5.2/Dev.OP-S-0.5.2-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `a84741c12c77d7d421025f63cf6845aabe486cbd4325b61ee5f6a2138df89495`
+- SHA-256: `bd3007a69fd36e1bb25eda7ff714eaa82649e23cd0d9c915f2f89e38c88ad1c5`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.5.1/Dev.OP-S-0.5.1-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.5.2/Dev.OP-S-0.5.2-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `eed117cd7afefc0a8948bd16d83c5eb1523773b96f3ec1e62b553291d148bf7b`
+- SHA-256: `c2bdd86fd712b262db71ae60d9d8bbdf8c2dcfe734520393f188a93d46249b5d`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.5.1
+## Что нового в 0.5.2
+
+- Розовый чат «Безопасность сервера» исчезает после успешной настройки: состояние становится `done`, служебный чат и напоминания удаляются.
+- Если удалить уже завершённый чат безопасности, он больше не возвращается через сутки.
+- При обновлении со старой версии оставшийся служебный чат также убирается.
+
+## Что было в 0.5.1
 
 - Агент больше не отвечает «Готово», если не зафиксировано ни одного
   изменения: он получает один корректирующий раунд и выполняет действие либо
