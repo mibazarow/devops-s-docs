@@ -5,34 +5,46 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.7.1 beta**, 12 декабря 2026.
+Текущая версия: **0.7.4 beta**, 12 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.1/Dev.OP-S-0.7.1-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.4/Dev.OP-S-0.7.4-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `bde901bda2a14272c376c4376b47b68b6a783ce5791be64404fdd0037a64f65f`
+- SHA-256: `5b3606ee07adf8a60190134a5b56e23daa65bef60b358009b37eaee5e45f9941`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.1/Dev.OP-S-0.7.1-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.4/Dev.OP-S-0.7.4-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `f09a2d4dec617a5033d3ee52de4be10fb49cfe3dad43163480b24f2012c44e74`
+- SHA-256: `e0512ff116ec1b527af4e00bb236737bf3d6340178faf91a4ecf2955a684e9ed`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.7.1
+## Что нового в 0.7.4
+
+- Один PreOperation-дамп на задачу вместо дампа на каждый D7-вызов. Массовое удаление больше не делает 24 дампа по 479 МБ.
+- PHP-мост: payload через stdin, корректный `chown user:group`, `set -euo`, `trap` cleanup, `memory_limit=512M`, повтор чтений при обрыве SSH.
+- Исправлено зависание после завершения потоковых команд.
+- Thinking-модели: `reasoning_content` сохраняется в истории и возвращается провайдеру; старые битые tool-call цепочки чинятся.
+- Context: настройка сжатия реально используется, индикатор показывает фактический расход, а не все сообщения чата.
+- D7: алиасы `SITE_ID → LID`, `ELEMENT_ID → IBLOCK_ELEMENT_ID`, `VALUE → DISCOUNT_VALUE`; поддержка `*_LENGTH`; `DETAIL_TEXT_TYPE`.
+- MCP и `db_d7_describe` в ядре; жёсткое правило проверять схему, а не угадывать поля.
+- Подтверждённое ограничение API автоматически становится микро-скиллом.
+- Обновлён сценарий видео: MCP и PHP-мост.
+
+## Что было в 0.7.1
 
 - Служебный администратор Битрикса `devops_agent`: всегда существует, по умолчанию деактивирован, пароль хранится только в секретах.
 - Агент умеет создавать, активировать, деактивировать и использовать админа для Marketplace/updater. Вход в панель автоматически деактивирует его после работы.
