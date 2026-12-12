@@ -5,34 +5,42 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.5.3 beta**, 12 декабря 2026.
+Текущая версия: **0.5.4 beta**, 12 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.5.3/Dev.OP-S-0.5.3-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.5.4/Dev.OP-S-0.5.4-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `118a5fa563905f39ec51d6b8faf9d1a15296fbbafd3f31ddd3ed2df8b4c7c1f6`
+- SHA-256: `967fab2400b063713ca2afc4852cf224ea9e6fec1171054bfa3beb5c947e82ef`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.5.3/Dev.OP-S-0.5.3-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.5.4/Dev.OP-S-0.5.4-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `a0761d5c382f4f3accf38ff1328654a1bf9ee8fdcff797d6851b9bfb22e02c29`
+- SHA-256: `5e377b80975844dd1ad21988cca666622dfe0579367b9b783eff0a8bd4737389`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.5.3
+## Что нового в 0.5.4
+
+- Правка одного элемента, раздела, свойств, SEO или картинки больше не делает полный дамп БД. Точка отката — `db_undo`, поэтому правка и откат занимают около секунды вместо минут.
+- Полный дамп по-прежнему создаётся перед массовой сменой статусов, произвольным `db_d7_write`, созданием инфоблока и восстановлением.
+- Потоковые операции (дамп, восстановление) больше не зависают после завершения команды.
+- Живое восстановление БД проверено: 568 таблиц, сайт поднят после окна обслуживания. На базе 1.3 ГБ это долгая операция — останавливайте сайт.
+- Обновлён слоган проекта.
+
+## Что было в 0.5.3
 
 - Исправлен живой агент на thinking-моделях: скрытое рассуждение (`reasoning_content`) теперь возвращается провайдеру в следующем раунде. Больше нет ошибки `400` на первом же инструменте.
 - Откат и удаление файлов на сервере работают после перехода на пользователя `devops`: удаление идёт через `sudo`, а не падает с «удалённые файлы не удалены».
