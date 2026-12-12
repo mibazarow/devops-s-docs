@@ -54,6 +54,7 @@ nav:
   - Сервер:
       - SSH-доступ: server/ssh.md
       - Управление сервером: server/management.md
+      - Служебный администратор: server/bitrix-admin.md
       - Проверка сайта: server/site-check.md
   - Файлы:
       - Синхронизация: files/sync.md
