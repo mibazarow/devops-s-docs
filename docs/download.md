@@ -5,34 +5,41 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.5.2 beta**, 12 декабря 2026.
+Текущая версия: **0.5.3 beta**, 12 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.5.2/Dev.OP-S-0.5.2-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.5.3/Dev.OP-S-0.5.3-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `bd3007a69fd36e1bb25eda7ff714eaa82649e23cd0d9c915f2f89e38c88ad1c5`
+- SHA-256: `118a5fa563905f39ec51d6b8faf9d1a15296fbbafd3f31ddd3ed2df8b4c7c1f6`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.5.2/Dev.OP-S-0.5.2-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.5.3/Dev.OP-S-0.5.3-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `c2bdd86fd712b262db71ae60d9d8bbdf8c2dcfe734520393f188a93d46249b5d`
+- SHA-256: `a0761d5c382f4f3accf38ff1328654a1bf9ee8fdcff797d6851b9bfb22e02c29`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.5.2
+## Что нового в 0.5.3
+
+- Исправлен живой агент на thinking-моделях: скрытое рассуждение (`reasoning_content`) теперь возвращается провайдеру в следующем раунде. Больше нет ошибки `400` на первом же инструменте.
+- Откат и удаление файлов на сервере работают после перехода на пользователя `devops`: удаление идёт через `sudo`, а не падает с «удалённые файлы не удалены».
+- Индексация содержимого БД ускорена: страницы по 400 элементов вместо 25, текст до 1500 символов. Полная переиндексация каталога из 64k элементов занимает около 4 минут вместо более 30.
+- Обновлён слоган проекта.
+
+## Что было в 0.5.2
 
 - Розовый чат «Безопасность сервера» исчезает после успешной настройки: состояние становится `done`, служебный чат и напоминания удаляются.
 - Если удалить уже завершённый чат безопасности, он больше не возвращается через сутки.
