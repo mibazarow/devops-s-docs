@@ -5,34 +5,41 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.7.4 beta**, 12 декабря 2026.
+Текущая версия: **0.7.5 beta**, 12 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.4/Dev.OP-S-0.7.4-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.5/Dev.OP-S-0.7.5-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `5b3606ee07adf8a60190134a5b56e23daa65bef60b358009b37eaee5e45f9941`
+- SHA-256: `ce705521b51481f00a77e126f63dc0f55eb326cda5230a8a07934b90fadd2d27`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.4/Dev.OP-S-0.7.4-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.5/Dev.OP-S-0.7.5-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `e0512ff116ec1b527af4e00bb236737bf3d6340178faf91a4ecf2955a684e9ed`
+- SHA-256: `3d480adf721fb6ed5a44fbc9cfea4edc9e78174e648e445654fd28fdc77e98bc`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.7.4
+## Что нового в 0.7.5
+
+- Ссылки в ответах агента стали кликабельными: обычные URL и Markdown-ссылки.
+- Клик открывает ссылку в системном браузере, а не внутри окна приложения.
+- Автолинковка не ломает URL с точкой/запятой на конце и не трогает ссылки внутри кода.
+- Один PreOperation-дамп на задачу и остальные исправления 0.7.4 входят в патч.
+
+## Что было в 0.7.4
 
 - Один PreOperation-дамп на задачу вместо дампа на каждый D7-вызов. Массовое удаление больше не делает 24 дампа по 479 МБ.
 - PHP-мост: payload через stdin, корректный `chown user:group`, `set -euo`, `trap` cleanup, `memory_limit=512M`, повтор чтений при обрыве SSH.
