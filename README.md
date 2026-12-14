@@ -26,7 +26,8 @@
 <a href="https://mibazarow.github.io/devops-s-docs/download/"><b>Скачать</b></a> ·
 <a href="https://mibazarow.github.io/devops-s-docs/getting-started/install/"><b>Установить</b></a> ·
 <a href="https://mibazarow.github.io/devops-s-docs/getting-started/first-run/"><b>Первый запуск</b></a> ·
-<a href="https://mibazarow.github.io/devops-s-docs/"><b>Документация</b></a>
+<a href="https://mibazarow.github.io/devops-s-docs/"><b>Документация</b></a> ·
+<a href="https://bazarow.ru/forum/forum7/1093-ai_agent-vnutri-1s_bitriks_-upravlenie-saytom-cherez-llm"><b>Поддержка</b></a>
 </p>
 
 > [!WARNING]
@@ -35,6 +36,20 @@
 > результат перед применением на живом сайте. Стабильной версии пока нет.
 
 </div>
+
+## Поддержка, идеи и обсуждение
+
+Dev.OP-S развивается в диалоге с владельцами сайтов. Если нашли ошибку, хотите
+предложить функцию, рассказать о неудобном сценарии или просто обсудить
+приложение — напишите на форум. Там же отвечаю по установке, настройке и
+рабочим вопросам.
+
+<p align="center">
+  <a href="https://bazarow.ru/forum/forum7/1093-ai_agent-vnutri-1s_bitriks_-upravlenie-saytom-cherez-llm"><b>Форум Dev.OP-S →</b></a>
+</p>
+
+GitHub Issues для обратной связи не используем: обсуждение, история и ответы
+остаются на форуме.
 
 ---
 
