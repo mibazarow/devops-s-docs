@@ -5,34 +5,43 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.7.8 beta**, 12 декабря 2026.
+Текущая версия: **0.8.1 beta**, 14 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.8/Dev.OP-S-0.7.8-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.8.1/Dev.OP-S-0.8.1-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `c5184da036c32e83dac87a5b2a2bdaa596436b94ab9a4326d13e1e56f4eee15a`
+- SHA-256: `5f51a91087f1d1e5a0b1a3ed60ff495d1db8888c87e990e445685baf613b08bb`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.8/Dev.OP-S-0.7.8-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.8.1/Dev.OP-S-0.8.1-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `f6f33449b317efac7c2cbbf06277a73caf6c63b60e857ff9b832ffc512ad7009`
+- SHA-256: `6d392c0f90d5b08cf31fa62acd779ee6b17456376cdc7c6a34936ff7eb6e11c0`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.7.8
+## Что нового в 0.8.1
+
+- Расписания умеют запускать любые задачи агента: `agent_task` + полный prompt.
+- Планировщик работает внутри приложения на его модели; серверный cron и отдельный AI-ключ не нужны.
+- На каждый запуск создаётся отдельный чат и задача; результат виден в истории.
+- `notify_owner` показывает системное уведомление: можно проверять новые заказы и сообщать владельцу.
+- Если провайдер модели временно недоступен, задача переходит в ожидание, а не падает.
+- `mib_smartconsultant_embedding` и `b_xml_tree` дампятся только схемой, без временного содержимого.
+
+## Что было в 0.7.8
 
 - Разные файлы в разных чатах больше не блокируют друг друга.
 - Один и тот же файл даёт нейтральное уведомление «обрабатывается в другом чате» и режим ожидания, а не красную ошибку.
