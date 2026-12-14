@@ -5,34 +5,43 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.7.5 beta**, 12 декабря 2026.
+Текущая версия: **0.7.8 beta**, 12 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.5/Dev.OP-S-0.7.5-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.8/Dev.OP-S-0.7.8-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `ce705521b51481f00a77e126f63dc0f55eb326cda5230a8a07934b90fadd2d27`
+- SHA-256: `c5184da036c32e83dac87a5b2a2bdaa596436b94ab9a4326d13e1e56f4eee15a`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.5/Dev.OP-S-0.7.5-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.7.8/Dev.OP-S-0.7.8-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `3d480adf721fb6ed5a44fbc9cfea4edc9e78174e648e445654fd28fdc77e98bc`
+- SHA-256: `f6f33449b317efac7c2cbbf06277a73caf6c63b60e857ff9b832ffc512ad7009`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.7.5
+## Что нового в 0.7.8
+
+- Разные файлы в разных чатах больше не блокируют друг друга.
+- Один и тот же файл даёт нейтральное уведомление «обрабатывается в другом чате» и режим ожидания, а не красную ошибку.
+- Read-only `server_exec` (`ls`, `cat`, `df`, `du`, `mysql SHOW/SELECT`, `systemctl status`) автоматически не берёт файловый/shell-lock.
+- Очевидные write-команды по-прежнему не могут обойти блокировку.
+- Промежуточные уточнения агента свёрнуты и называются «уточнений N», а не «ошибок N».
+- Для анализа БД запрещён обход через `server_exec` и произвольный PHP: только D7/`db_*` и PHP-мост.
+
+## Что было в 0.7.5
 
 - Ссылки в ответах агента стали кликабельными: обычные URL и Markdown-ссылки.
 - Клик открывает ссылку в системном браузере, а не внутри окна приложения.
