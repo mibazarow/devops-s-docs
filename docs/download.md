@@ -5,41 +5,50 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.9.0 beta**, 16 декабря 2026.
+Текущая версия: **0.9.2 beta**, 16 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.9.0/Dev.OP-S-0.9.0-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.9.2/Dev.OP-S-0.9.2-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `f3565baa9dcd16227759abce0a8c0a73db8672380cdf7d59fae674e5b7946924`
+- SHA-256: `7c068a0ef6b03cd76033260af5046b6ee890b576544a4510e97ea92aecb6b7ce`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.8.1/Dev.OP-S-0.8.1-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.9.2/Dev.OP-S-0.9.2-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `6d392c0f90d5b08cf31fa62acd779ee6b17456376cdc7c6a34936ff7eb6e11c0`
+- SHA-256: `7f2942868618fe6e3f34ae976bf866d239d5e8769d27645e4c03e63da9a6cef2`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.9.0
+## Что нового в 0.9.2
+
+- Длинные задачи агента в расписаниях больше не блокируют остальные расписания; повторный запуск той же задачи во время выполнения исключён.
+- Убран потенциальный panic при обращении к уже закрытому SSH-соединению — возвращается понятная ошибка.
+- `notify_owner` корректно учитывается как действие с побочным эффектом.
+- Убраны production-`unwrap` в разборе PHP и `unreachable!` в файловых правках.
+- Крупные модули ядра разнесены по ответственностям, тесты вынесены отдельно; поведение сохранено.
+- В релизе обе сборки: macOS Apple Silicon и Windows x64.
+
+## Что было в 0.9.0
 
 - Рефакторинг серверных проверок и планировщика без изменения поведения.
 - Расписания запускают любые задачи агента через `agent_task` и полный prompt.
 - `notify_owner` для системных уведомлений о новых заказах и результатах.
 - При недоступности провайдера задача ждёт, а не падает.
 - `mib_smartconsultant_embedding` и `b_xml_tree` — только схема в дампе.
-- Windows-установщик 0.9.0 будет добавлен в релиз после включения сборочного хоста; пока доступен 0.8.1.
+- Windows-установщик 0.9.0 не выпускался; актуальная Windows-сборка входит в 0.9.2.
 
 ## Что было в 0.8.1
 
