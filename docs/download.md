@@ -5,34 +5,39 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.11.0 beta**, 21 декабря 2026.
+Текущая версия: **0.12.1 beta**, 21 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.11.0/Dev.OP-S-0.11.0-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.12.1/Dev.OP-S-0.12.1-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `0364611cebb00e49223b0aa3f9cb4776e7abd2d94323a587e48b0787fa622d20`
+- SHA-256: `d57a943e17d1619b0ab6a7637af0cbf259f91866903990d4b513cebae7e4ae83`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.11.0/Dev.OP-S-0.11.0-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.12.1/Dev.OP-S-0.12.1-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `e4b6aa9b96fc1d2676a1f56c7f8f33f50af0d1ebbe6b3e7a889e20fa604a05b0`
+- SHA-256: `4cfa708e7aedcef3b8c28f69e4292f301574bcf69edaf0ca5fbd3c9b5f345c92`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.11.0
+## Что нового в 0.12.1
+
+- Версия 0.12.1 включает все наработки 0.11.0: подтверждения опасных действий движком, вопросы с вариантами ответа, план задачи, панель изменений с diff, потоковый черновик ответа, команды композера (`@`, `/`, `/btw`), защиту BxMCP/браузера/MCP/LLM, автоматизации и `job_wait`.
+- В релизе обе сборки: macOS Apple Silicon (DMG) и Windows x64 (EXE-установщик с Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime).
+
+## Что было в 0.11.0
 
 - Полный рефакторинг-пасс без изменения поведения: общий shell-quote, единый рендер diff, общий редактор секретов, удалены мёртвые реэкспорты и дубли.
 - Подтверждение опасных действий движком: карточки «Подтвердить / Отклонить / Разрешать всегда», правила в «Настройках → Разрешения».
