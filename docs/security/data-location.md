@@ -14,7 +14,7 @@
 ├── runtime/logs/            # журналы приложения
 └── projects/
     └── example_com/
-        ├── config/          # настройки, секреты, MCP
+        ├── config/          # настройки, секреты, MCP, токен встроенного MCP (mcp_token)
         ├── data/            # app.db, индексы, документы, скиллы
         ├── runtime/         # логи, tmp, браузер
         ├── backups/         # db (.db.zst), files, archives
