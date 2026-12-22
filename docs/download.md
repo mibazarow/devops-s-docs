@@ -5,34 +5,41 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.12.1 beta**, 21 декабря 2026.
+Текущая версия: **0.13.0 beta**, 22 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.12.1/Dev.OP-S-0.12.1-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.13.0/Dev.OP-S-0.13.0-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 13 или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `d57a943e17d1619b0ab6a7637af0cbf259f91866903990d4b513cebae7e4ae83`
+- SHA-256: `6c6ad8f369d2c99fa2fd236348a219ccaa7a8381be0473ec8ea4c936ac6fd28e`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.12.1/Dev.OP-S-0.12.1-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.13.0/Dev.OP-S-0.13.0-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `4cfa708e7aedcef3b8c28f69e4292f301574bcf69edaf0ca5fbd3c9b5f345c92`
+- SHA-256: `1e2d1f447b5cee4ed1feb08941b3a716e6033b0887484b07b1a6a937cae9e383`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.12.1
+## Что нового в 0.13.0
+
+- Общий сервер: приложение помнит соседние сайты на одном сервере — другие проекты и найденные Bitrix-папки — и передаёт их агенту.
+- Перед изменениями уровня сервера (веб-сервер, PHP, MySQL, cron, systemd, пакеты, firewall, права) агент проверяет соседние сайты и предупреждает, если действие может их затронуть; предупреждение также видно в карточке подтверждения.
+- Новый сайт на уже добавленном сервере: онбординг не выбирает чужую папку сайта наугад и не запускает синхронизацию без подтверждённого docroot.
+- В релизе обе сборки: macOS Apple Silicon (DMG) и Windows x64 (EXE-установщик с Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime). Windows-установщик собран нативно на Windows.
+
+## Что было в 0.12.1
 
 - Версия 0.12.1 включает все наработки 0.11.0: подтверждения опасных действий движком, вопросы с вариантами ответа, план задачи, панель изменений с diff, потоковый черновик ответа, команды композера (`@`, `/`, `/btw`), защиту BxMCP/браузера/MCP/LLM, автоматизации и `job_wait`.
 - В релизе обе сборки: macOS Apple Silicon (DMG) и Windows x64 (EXE-установщик с Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime).
