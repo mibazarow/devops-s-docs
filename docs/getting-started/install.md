@@ -16,7 +16,7 @@
 
 Требования:
 
-- macOS 13 или новее, Apple Silicon (arm64);
+- macOS 11 (Big Sur) или новее, Apple Silicon (arm64);
 - SSH-доступ к серверу сайта.
 
 Установка:

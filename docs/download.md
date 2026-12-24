@@ -13,7 +13,7 @@
 
 [Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.13.0/Dev.OP-S-0.13.0-beta-aarch64.dmg){ .md-button .md-button--primary }
 
-- macOS 13 или новее, Apple Silicon (arm64).
+- macOS 11 (Big Sur) или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
 - SHA-256: `6c6ad8f369d2c99fa2fd236348a219ccaa7a8381be0473ec8ea4c936ac6fd28e`
 
