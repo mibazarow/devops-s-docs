@@ -5,34 +5,40 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.14.1 beta**, 25 декабря 2026.
+Текущая версия: **0.15.1 beta**, 25 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.14.1/Dev.OP-S-0.14.1-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.15.1/Dev.OP-S-0.15.1-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 11 (Big Sur) или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `5f7b8c892e70dfd8e856577029dcbb7193b10cda487873ab799daa8b50f35825`
+- SHA-256: `9823c2b624d5a9e636dbe4d8ec781c7ecf2ea8ce3db0635cd829cb96b00f7950`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.14.1/Dev.OP-S-0.14.1-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.15.1/Dev.OP-S-0.15.1-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `0208382e8cdfde4c83c633d8adef940b126e81c49ae4821868c0931f86641d91`
+- SHA-256: `bc330e5645f4af99753e03019d4a22aba38d3c664fa6cc546e79e80f5edfb290`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.14.1
+## Что нового в 0.15.1
+
+- Исправлен краш при закрытии приложения во время обновления документации Битрикса: движок EmbeddingGemma корректно останавливается и освобождается до выхода.
+- Проверка восстановления большого дампа больше не обрывается по 20-секундной неактивности SSH: включены keepalive, а обрыв соединения честно считается ошибкой.
+- В релизе обе сборки: macOS Apple Silicon (DMG) и Windows x64 (EXE-установщик с Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime).
+
+## Что было в 0.14.1
 
 - Проверка восстановления резервной копии БД теперь работает и на серверах, где пользователю БД не выдано право `CREATE DATABASE`: временная база создаётся через `sudo -n mysql`, импорт идёт от сайтового пользователя, временная база и права удаляются после проверки.
 - Синхронизация `upload/` больше не падает с `Permission denied`: при нехватке прав каталог читается и скачивается через `sudo -n`, а если sudo недоступен — выводится понятная ошибка.
