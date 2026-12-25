@@ -5,34 +5,41 @@
     обязательно делайте резервные копии важных данных и проверяйте результат
     перед применением на живом сайте. Стабильной версии пока нет.
 
-Текущая версия: **0.15.1 beta**, 25 декабря 2026.
+Текущая версия: **0.16.0 beta**, 25 декабря 2026.
 
 [Все релизы](https://github.com/mibazarow/devops-s-docs/releases){ .md-button }
 
 ## macOS
 
-[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.15.1/Dev.OP-S-0.15.1-beta-aarch64.dmg){ .md-button .md-button--primary }
+[Скачать DMG для Apple Silicon](https://github.com/mibazarow/devops-s-docs/releases/download/v0.16.0/Dev.OP-S-0.16.0-beta-aarch64.dmg){ .md-button .md-button--primary }
 
 - macOS 11 (Big Sur) или новее, Apple Silicon (arm64).
 - Внутри: Chrome, EmbeddingGemma, WebView2 не нужен.
-- SHA-256: `9823c2b624d5a9e636dbe4d8ec781c7ecf2ea8ce3db0635cd829cb96b00f7950`
+- SHA-256: `ef1a0e41388f2a6abf15abdc8873fbaa390dbfa7e1e32d3e926421afe87de216`
 
 Приложение не подписано и не нотаризовано. Если macOS предупреждает о
 разработчике, откройте через правый клик → **Открыть**.
 
 ## Windows
 
-[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.15.1/Dev.OP-S-0.15.1-beta-x64-setup.exe){ .md-button .md-button--primary }
+[Скачать установщик для Windows x64](https://github.com/mibazarow/devops-s-docs/releases/download/v0.16.0/Dev.OP-S-0.16.0-beta-x64-setup.exe){ .md-button .md-button--primary }
 
 - Windows 10/11 x64.
 - Внутри: Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime.
 - Отдельно ставить Chrome или Visual C++ не нужно.
-- SHA-256: `bc330e5645f4af99753e03019d4a22aba38d3c664fa6cc546e79e80f5edfb290`
+- SHA-256: `cecc0db44e9bdeb1beb01797e518d109e249b06e0d22e711763035441b01f8e5`
 
 Установщик не подписан, поэтому SmartScreen может предупредить о неизвестном
 издателе. Нажмите «Подробнее» → «Выполнить в любом случае».
 
-## Что нового в 0.15.1
+## Что нового в 0.16.0
+
+- Обновление документации Битрикса больше не пересчитывает эмбеддинги всех 32 тысяч фрагментов: неизменившиеся и перенесённые чанки переиспользуют готовые векторы, одинаковые тексты считаются один раз, досчитываются только новые или изменённые фрагменты.
+- Поиск по документации пропускает векторы несовместимой размерности.
+- Версия в сайдбаре (внизу слева) теперь берётся из самого приложения и больше не отстаёт от релиза.
+- В релизе обе сборки: macOS Apple Silicon (DMG) и Windows x64 (EXE-установщик с Chrome, EmbeddingGemma, WebView2 Runtime и VC++ Runtime).
+
+## Что было в 0.15.1
 
 - Исправлен краш при закрытии приложения во время обновления документации Битрикса: движок EmbeddingGemma корректно останавливается и освобождается до выхода.
 - Проверка восстановления большого дампа больше не обрывается по 20-секундной неактивности SSH: включены keepalive, а обрыв соединения честно считается ошибкой.
